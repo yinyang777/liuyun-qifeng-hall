@@ -1,0 +1,19 @@
+# Dependencies
+node_modules/
+
+# Build outputs
+dist/
+.offline-tmp/
+.offline-build-tmp/
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+
+# Environment & logs
+.env
+.env.*
+*.log
+
+# Safety: keep external docs out of repo
+*.docx
